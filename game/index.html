@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <title>Ensō Fighters — Way of the Empty Hand</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="game-canvas"></canvas>
+  <div id="touch-controls" class="hidden">
+    <div class="touch-dpad" id="touch-dpad">
+      <div class="dpad-btn" data-dir="up">▲</div>
+      <div class="dpad-btn" data-dir="left">◀</div>
+      <div class="dpad-btn" data-dir="right">▶</div>
+      <div class="dpad-btn" data-dir="down">▼</div>
+    </div>
+    <div class="touch-actions" id="touch-actions">
+      <div class="action-btn" data-action="attack">拳</div>
+      <div class="action-btn" data-action="special">氣</div>
+      <div class="action-btn" data-action="jump">跳</div>
+      <div class="action-btn" data-action="guard">守</div>
+    </div>
+  </div>
+
+  <!-- Engine -->
+  <script src="js/engine/constants.js"></script>
+  <script src="js/engine/utils.js"></script>
+  <script src="js/engine/camera.js"></script>
+  <script src="js/engine/particles.js"></script>
+  <script src="js/engine/physics.js"></script>
+  <script src="js/engine/collision.js"></script>
+
+  <!-- Input -->
+  <script src="js/input/inputManager.js"></script>
+
+  <!-- Audio -->
+  <script src="js/audio/audioManager.js"></script>
+
+  <!-- Entities -->
+  <script src="js/entities/fighter.js"></script>
+  <script src="js/entities/characters.js"></script>
+  <script src="js/entities/projectile.js"></script>
+
+  <!-- Maps -->
+  <script src="js/maps/mapData.js"></script>
+  <script src="js/maps/mapRenderer.js"></script>
+
+  <!-- UI -->
+  <script src="js/ui/hud.js"></script>
+  <script src="js/ui/menus.js"></script>
+
+  <!-- Main -->
+  <script src="js/game.js"></script>
+</body>
+</html>
